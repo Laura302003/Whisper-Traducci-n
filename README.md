@@ -256,3 +256,4 @@ Note that the CPU version:
 - The GPU version can handle real-time transcription for multiple streams
 - The CPU version may struggle with real-time performance and is best used for testing or development
 - Consider using a smaller model size (tiny or base) for CPU usage
+"# Whisper-Traducci-n" 
